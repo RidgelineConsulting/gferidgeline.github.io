@@ -544,6 +544,23 @@ section {
     transform: translateY(-4px);
 }
 
+/* Supporting services are visually subordinate to the two primary offers. */
+.service-badge.badge-supporting {
+    color: var(--text-muted);
+    background: transparent;
+    border-color: var(--border);
+}
+
+.supporting-break {
+    padding: 4rem 0 3rem;
+    background: var(--bg-primary);
+    border-top: 1px solid var(--border);
+}
+
+.supporting-break .section-intro {
+    margin-bottom: 0;
+}
+
 .service-badge {
     display: inline-block;
     font-family: var(--font-display);
