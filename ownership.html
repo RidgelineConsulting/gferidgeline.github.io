@@ -1,0 +1,294 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ownership &amp; Continuity | Ridgeline Consulting</title>
+    <meta name="description" content="Terms settled before work starts: documented architecture and reproducible deployment, adversarial review before any client login, insurance, IP and license terms agreed up front, and transition terms in the contract.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="styles.css">
+    <meta property="og:title" content="Ridgeline Consulting">
+    <meta property="og:description" content="Terms settled before the first line of code: what you own, what's documented, and what happens if I'm unavailable.">
+    <meta property="og:image" content="https://gferidgeline.com/og-image.png">
+    <meta property="og:url" content="https://gferidgeline.com/ownership.html">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <img src="logo.svg" alt="Ridgeline Consulting">
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="services.html">Services</a></li>
+                <li><a href="work.html">Work</a></li>
+                <li><a href="ownership.html" class="active">Ownership</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="nav-cta">Let's Talk</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <div class="container">
+            <div class="page-header-tag">Ownership &amp; Continuity</div>
+            <h1>Everything settled before the first line of code.</h1>
+            <p class="page-header-sub">What you own, what's documented, what happens if I'm unavailable. Agreed in writing before work starts, rather than negotiated at the end when you have the least leverage.</p>
+        </div>
+    </div>
+
+    <!-- FRAMING -->
+    <section class="services-surface">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content">
+                    <div class="service-badge">The Short Version</div>
+                    <h2>One person doesn't have to mean one point of failure.</h2>
+                    <p>Working with me means senior attention on the whole engagement and no hand-offs. It also raises a fair question about what happens if I'm not around. That question gets answered in the contract rather than left to goodwill: documented systems, defined transition terms, and written agreement on what you own before anyone writes code.</p>
+                    <p>Every item below is settled up front. None of it appears mid-negotiation as a concession, and none of it is a promise you have to take on faith. It's in the engagement before work starts, where you can hold me to it.</p>
+                </div>
+                <div class="service-detail-sidebar">
+                    <h3>Settled Before Work Starts</h3>
+                    <div class="sidebar-list">
+                        <div class="sidebar-list-item">Ownership and license terms, agreed in writing up front</div>
+                        <div class="sidebar-list-item">Documented architecture and reproducible deployment</div>
+                        <div class="sidebar-list-item">Adversarial security review before any client login</div>
+                        <div class="sidebar-list-item">Technology E&amp;O coverage bound before any engagement starts</div>
+                        <div class="sidebar-list-item">Transition and continuity terms in the contract</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOCUMENTED ARCHITECTURE -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content">
+                    <div class="service-badge">01</div>
+                    <h2>Documented architecture, reproducible deployment.</h2>
+                    <p>Delivery isn't complete until the system ships with written architecture documentation and a deployment runbook. Another engineer can stand the system up, operate it, and extend it without me in the room. That's a deliverable in the contract, not a courtesy.</p>
+                    <p>That's the test I build to: if I'm unavailable, your system is an asset with documentation, not a mystery with a password.</p>
+                </div>
+                <div class="service-detail-sidebar">
+                    <h3>What Ships With the System</h3>
+                    <div class="sidebar-list">
+                        <div class="sidebar-list-item">Architecture documentation: what the pieces are and why</div>
+                        <div class="sidebar-list-item">Deployment runbook: how to stand it up from scratch</div>
+                        <div class="sidebar-list-item">Data model documentation</div>
+                        <div class="sidebar-list-item">Operating notes for whoever maintains it after me</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="arch-figure">
+                <div class="arch-figure-head">
+                    <h3>What that looks like in practice.</h3>
+                    <p>Systems die at organizations when nobody can see how they work. Engineered architecture is what makes one last. Below is the system design of a working estimating engine I built as a demonstration: the rules live in configuration the client can read, the engine is deterministic code, the AI is fenced to one bounded job and never prices anything, and every output carries a provenance stamp.</p>
+                </div>
+                <svg viewBox="0 0 960 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="System design diagram of the ROM estimating demo: configuration files feed a four-stage deterministic engine, an AI assist is fenced to pre-filling intake, a test gate checks determinism, and the output carries a provenance stamp.">
+                    <defs>
+                        <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                            <path d="M 0 0 L 10 5 L 0 10 z" fill="#4A4A52"/>
+                        </marker>
+                        <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                            <path d="M 0 0 L 10 5 L 0 10 z" fill="#8B4726"/>
+                        </marker>
+                    </defs>
+
+                    <!-- CONFIG column -->
+                    <rect x="20" y="84" width="210" height="210" rx="6" fill="rgba(92,112,70,0.08)" stroke="#5C7046" stroke-width="1.5"/>
+                    <text x="40" y="114" font-family="Syne, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#5C7046">RULES AS CONFIG</text>
+                    <text x="40" y="132" font-family="Outfit, sans-serif" font-size="11" fill="#4A4A52">Readable by the client</text>
+                    <rect x="40" y="148" width="170" height="34" rx="4" fill="#FFFFFF" stroke="#DAD6CA"/>
+                    <text x="52" y="169" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">Intake rules + fallbacks</text>
+                    <rect x="40" y="190" width="170" height="34" rx="4" fill="#FFFFFF" stroke="#DAD6CA"/>
+                    <text x="52" y="211" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">Scope + takeoff rules</text>
+                    <rect x="40" y="232" width="170" height="34" rx="4" fill="#FFFFFF" stroke="#DAD6CA"/>
+                    <text x="52" y="253" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">Pricing + location factors</text>
+
+                    <!-- CONFIG -> ENGINE -->
+                    <line x1="230" y1="189" x2="266" y2="189" stroke="#4A4A52" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+                    <!-- ENGINE group -->
+                    <rect x="270" y="84" width="440" height="130" rx="6" fill="none" stroke="#1C1C24" stroke-width="1.5"/>
+                    <text x="290" y="114" font-family="Syne, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#1C1C24">DETERMINISTIC ENGINE</text>
+                    <text x="690" y="114" text-anchor="end" font-family="Outfit, sans-serif" font-size="11" fill="#4A4A52">Same input, same number, every run</text>
+                    <rect x="288" y="140" width="92" height="52" rx="4" fill="#1C1C24"/>
+                    <text x="334" y="171" font-family="Outfit, sans-serif" font-size="12" font-weight="600" fill="#F2EDE8" text-anchor="middle">Intake</text>
+                    <line x1="380" y1="166" x2="392" y2="166" stroke="#4A4A52" stroke-width="1.5" marker-end="url(#arrow)"/>
+                    <rect x="395" y="140" width="92" height="52" rx="4" fill="#1C1C24"/>
+                    <text x="441" y="171" font-family="Outfit, sans-serif" font-size="12" font-weight="600" fill="#F2EDE8" text-anchor="middle">Takeoff</text>
+                    <line x1="487" y1="166" x2="499" y2="166" stroke="#4A4A52" stroke-width="1.5" marker-end="url(#arrow)"/>
+                    <rect x="502" y="140" width="92" height="52" rx="4" fill="#1C1C24"/>
+                    <text x="548" y="171" font-family="Outfit, sans-serif" font-size="12" font-weight="600" fill="#F2EDE8" text-anchor="middle">Pricing</text>
+                    <line x1="594" y1="166" x2="606" y2="166" stroke="#4A4A52" stroke-width="1.5" marker-end="url(#arrow)"/>
+                    <rect x="609" y="140" width="86" height="52" rx="4" fill="#1C1C24"/>
+                    <text x="652" y="165" font-family="Outfit, sans-serif" font-size="12" font-weight="600" fill="#F2EDE8" text-anchor="middle">ROM</text>
+                    <text x="652" y="180" font-family="Outfit, sans-serif" font-size="10" fill="#A9A9B2" text-anchor="middle">range band</text>
+
+                    <!-- ENGINE -> OUTPUT -->
+                    <line x1="710" y1="166" x2="736" y2="166" stroke="#4A4A52" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+                    <!-- OUTPUT -->
+                    <rect x="740" y="84" width="200" height="270" rx="6" fill="#FFFFFF" stroke="#1C1C24" stroke-width="1.5"/>
+                    <text x="760" y="114" font-family="Syne, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#1C1C24">THE ESTIMATE</text>
+                    <text x="760" y="146" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">Cost breakdown and</text>
+                    <text x="760" y="162" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">scope line items</text>
+                    <text x="760" y="190" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">Every assumption flagged,</text>
+                    <text x="760" y="206" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">with its justification</text>
+                    <text x="760" y="234" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">Exclusions stated</text>
+                    <rect x="760" y="256" width="160" height="30" rx="4" fill="rgba(164,85,45,0.1)" stroke="#8B4726" stroke-dasharray="0"/>
+                    <text x="770" y="275" font-family="Syne, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1" fill="#8B4726">PROVENANCE STAMP</text>
+                    <text x="760" y="308" font-family="Outfit, sans-serif" font-size="11" fill="#4A4A52">Run hash records exactly</text>
+                    <text x="760" y="323" font-family="Outfit, sans-serif" font-size="11" fill="#4A4A52">which rules produced</text>
+                    <text x="760" y="338" font-family="Outfit, sans-serif" font-size="11" fill="#4A4A52">this number</text>
+
+                    <!-- AI fenced box -->
+                    <rect x="270" y="300" width="200" height="110" rx="6" fill="rgba(164,85,45,0.06)" stroke="#8B4726" stroke-width="1.5" stroke-dasharray="6 4"/>
+                    <text x="290" y="330" font-family="Syne, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#8B4726">AI, FENCED</text>
+                    <text x="290" y="352" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">Reads documents,</text>
+                    <text x="290" y="368" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">pre-fills the intake form.</text>
+                    <text x="290" y="390" font-family="Outfit, sans-serif" font-size="12" font-weight="600" fill="#8B4726">Button-gated. Never prices.</text>
+                    <line x1="345" y1="300" x2="335" y2="196" stroke="#8B4726" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrowOrange)"/>
+
+                    <!-- TEST GATE -->
+                    <rect x="510" y="316" width="200" height="80" rx="6" fill="#FFFFFF" stroke="#5C7046" stroke-width="1.5"/>
+                    <text x="530" y="346" font-family="Syne, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#5C7046">TEST GATE</text>
+                    <text x="530" y="368" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">Determinism checks run</text>
+                    <text x="530" y="384" font-family="Outfit, sans-serif" font-size="12" fill="#1C1C24">against the whole engine</text>
+                    <line x1="610" y1="316" x2="610" y2="218" stroke="#5C7046" stroke-width="1.5" marker-end="url(#arrow)"/>
+                </svg>
+                <p class="arch-figure-caption">Simplified view of a real build. The full drawing, with the data model and deployment runbook, is part of what ships with every system.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADVERSARIAL SECURITY REVIEW -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content">
+                    <div class="service-badge">02</div>
+                    <h2>Adversarial security review before any client login.</h2>
+                    <p>Before any client credential is issued on a system I built, it goes through an adversarial review pass. The reviewers work independently of the build, from the code and the running system, and they're instructed to break it rather than sign off on it. I fix what they surface and re-verify before anyone logs in. This isn't aspirational: I run it on my own products today, and I'll walk you through what the pass found on yours.</p>
+                    <p>My own gate is never the final gate. You're welcome to put your own reviewers on top of it, and the system is documented and externally auditable by design so they have something real to work with.</p>
+                </div>
+                <div class="service-detail-sidebar">
+                    <h3>What the Review Covers</h3>
+                    <div class="sidebar-list">
+                        <div class="sidebar-list-item">Authentication and access control</div>
+                        <div class="sidebar-list-item">Data isolation between roles and companies</div>
+                        <div class="sidebar-list-item">Client-visible surfaces checked for information leakage</div>
+                        <div class="sidebar-list-item">Findings fixed and re-verified before go-live</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INSURANCE, IP, CONTINUITY -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content">
+                    <div class="service-badge">03</div>
+                    <h2>Insurance, IP terms, and continuity. In writing, up front.</h2>
+                    <p><strong>Insurance.</strong> Technology errors and omissions coverage is bound before any engagement starts, at limits appropriate to the work. Certificates of insurance are provided during diligence.</p>
+                    <p><strong>IP and license terms.</strong> Ownership is settled in writing before any code exists: what you own outright, what's licensed, and on what terms. There's no ambiguity to litigate later, and no discovering after delivery that a core component belongs to the vendor. Where an engagement calls for you to own the system outright, that transfer is scoped and priced as part of the deal rather than left to argue about at the end.</p>
+                    <p><strong>Transition and continuity.</strong> The engagement contract includes defined off-boarding: credential handover, documentation delivery, and a support window. Continuity terms cover what happens if I'm unavailable. The plan for the worst case is signed before the work starts, not improvised during it.</p>
+                </div>
+                <div class="service-detail-sidebar">
+                    <h3>Fixed Before Work Starts</h3>
+                    <div class="sidebar-list">
+                        <div class="sidebar-list-item">Who owns the deliverables, in writing</div>
+                        <div class="sidebar-list-item">License scope for anything not owned outright</div>
+                        <div class="sidebar-list-item">Ownership transfer available, scoped per engagement</div>
+                        <div class="sidebar-list-item">Credential and documentation handover terms</div>
+                        <div class="sidebar-list-item">Support window and off-boarding process</div>
+                        <div class="sidebar-list-item">Continuity terms if I'm unavailable</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DATA HANDLING & AI USE -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-detail-grid">
+                <div class="service-detail-content">
+                    <div class="service-badge">04</div>
+                    <h2>Data handling and AI use, documented.</h2>
+                    <p>I've spent years working inside operations governed by ITAR, CUI, and CMMC, so I know what those constraints demand day to day and what a reviewer expects to find. To be exact about it: GFE Ridgeline holds no compliance certification of its own, and I won't imply otherwise. If your engagement requires work inside a certified environment, that belongs in scope before anything starts.</p>
+                    <p>What I do carry is a written operating procedure governing how I handle client data and what may reach external services, including AI tooling. A client-facing statement of that is available on request, and if your compliance team has questions it doesn't answer, they can ask me directly.</p>
+                </div>
+                <div class="service-detail-sidebar">
+                    <h3>For Your Compliance Team</h3>
+                    <div class="sidebar-list">
+                        <div class="sidebar-list-item">Written operating procedure governs data and tool use</div>
+                        <div class="sidebar-list-item">Data boundaries defined per engagement</div>
+                        <div class="sidebar-list-item">Statement of AI use available on request</div>
+                        <div class="sidebar-list-item">Experience working inside ITAR, CUI, and CMMC environments</div>
+                        <div class="sidebar-list-item">No certification claimed on GFE Ridgeline's behalf</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>Ask me the hard questions first.</h2>
+            <p>If your diligence checklist has an item this page doesn't answer, send it over. Settling the vendor risk questions early is in both of our interests.</p>
+            <a href="contact.html" class="hero-cta">
+                Start a Conversation
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-logo-text"><span class="gfe">GFE</span> RIDGELINE CONSULTING</div>
+                <ul class="footer-links">
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="work.html">Work</a></li>
+                    <li><a href="ownership.html">Ownership</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <p class="footer-copy">&copy; 2026 GFE Ridgeline Consulting, LLC. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobileToggle').addEventListener('click', function() {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+        window.addEventListener('scroll', function() {
+            document.querySelector('nav').classList.toggle('scrolled', window.scrollY > 50);
+        });
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>

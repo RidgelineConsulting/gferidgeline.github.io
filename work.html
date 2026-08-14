@@ -1,19 +1,19 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Work | Ridgeline Consulting</title>
-    <meta name="description" content="Real problems diagnosed and solved. Platform builds, lead generation systems, and workforce architecture for small businesses.">
+    <meta name="description" content="Systems built around how each operation actually runs: an engagement scoping instrument, a custom CRM, a consumer app, and an estimating engine. Each labeled for what it was.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="styles.css">
     <meta property="og:title" content="Ridgeline Consulting">
-    <meta property="og:description" content="You're paying for 5 apps that don't talk to each other. I build one that does all of it.">
+    <meta property="og:description" content="Systems built around how each operation actually runs. Every entry labeled for what it was: client engagement, in-house build, or demonstration.">
     <meta property="og:image" content="https://gferidgeline.com/og-image.png">
-    <meta property="og:url" content="https://gferidgeline.com">
+    <meta property="og:url" content="https://gferidgeline.com/work.html">
 </head>
 <body>
 
@@ -26,6 +26,7 @@
             <ul class="nav-links" id="navLinks">
                 <li><a href="services.html">Services</a></li>
                 <li><a href="work.html" class="active">Work</a></li>
+                <li><a href="ownership.html">Ownership</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="contact.html" class="nav-cta">Let's Talk</a></li>
             </ul>
@@ -42,7 +43,7 @@
         <div class="container">
             <div class="page-header-tag">Work</div>
             <h1>Problems I've found. Systems I've built.</h1>
-            <p class="page-header-sub">Every engagement starts the same way: someone knows something is broken but isn't sure exactly what. Here's what I found and what I built.</p>
+            <p class="page-header-sub">Different problems, same method: find what's actually driving the cost, then build the thing that fixes it. Not everything here was a paid engagement, and every entry says which it was.</p>
         </div>
     </div>
 
@@ -51,13 +52,45 @@
         <div class="container">
             <div class="case-studies-grid">
 
-                <!-- Case Study 1 -->
+                <!-- 01 -->
                 <div class="case-study reveal">
                     <div class="case-study-header" onclick="this.parentElement.classList.toggle('active')">
                         <div class="case-study-left">
                             <div class="case-study-number">01</div>
                             <div>
-                                <h3>Custom Platform for a Trucking Company</h3>
+                                <span class="case-study-tag tag-own">Built for GFE Ridgeline</span>
+                                <h3>The Engagement Scoping Instrument</h3>
+                                <div class="client-type">Ridgeline's own scoping platform, used on live engagements</div>
+                            </div>
+                        </div>
+                        <div class="case-study-toggle">+</div>
+                    </div>
+                    <div class="case-study-content">
+                        <div class="case-study-body">
+                            <div class="case-study-col">
+                                <h4>The Problem</h4>
+                                <p>Scoping a build normally happens in a document nobody reads and a proposal that hides its assumptions. By the time a disagreement about scope surfaces, someone is already building the wrong thing.</p>
+                            </div>
+                            <div class="case-study-col">
+                                <h4>What I Built</h4>
+                                <p>A living specification the client logs into. The scope is a navigable tree of programs and modules, each carrying its requirements, open questions, documents, and the flows connecting it to everything else. Password and two-factor login, and every engagement runs on its own physically separate instance and database.</p>
+                            </div>
+                            <div class="case-study-col">
+                                <h4>The Result</h4>
+                                <p>Clients watch the scope take shape instead of receiving a proposal, and open questions are visible to both sides while they are still cheap to answer. This is the instrument I scope with. It isn't a product for sale.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 02 -->
+                <div class="case-study reveal reveal-delay-1">
+                    <div class="case-study-header" onclick="this.parentElement.classList.toggle('active')">
+                        <div class="case-study-left">
+                            <div class="case-study-number">02</div>
+                            <div>
+                                <span class="case-study-tag tag-client">Client engagement</span>
+                                <h3>Custom CRM for a Transportation Company</h3>
                                 <div class="client-type">Transportation &amp; freight, multi-segment operation</div>
                             </div>
                         </div>
@@ -67,58 +100,60 @@
                         <div class="case-study-body">
                             <div class="case-study-col">
                                 <h4>The Problem</h4>
-                                <p>Lead gen workflow was scattered across multiple tools with no connection between prospecting, research, and outreach. The owner knew the market segments but had no system to find prospects, track them, or hand them off to sales. Growth depended entirely on existing relationships.</p>
+                                <p>Growth depended entirely on existing relationships. The owner knew the market segments but had no system to find prospects, qualify them, track them, or hand them off to sales. Business development was a person's memory, not an operation.</p>
                             </div>
                             <div class="case-study-col">
                                 <h4>What I Built</h4>
-                                <p>One platform. Lead discovery, enrichment, company research, dashboard, and analytics. Everything in one place. No more tab-switching, no more spreadsheets, no more lost prospects. Built in a week.</p>
+                                <p>A custom CRM built around how their sales motion actually works, with pipeline intelligence feeding it: prospect discovery, enrichment, company research, dashboard, and analytics, segmented by the company's actual service lines. Delivered as a working system, not a report.</p>
                             </div>
                             <div class="case-study-col">
                                 <h4>The Result</h4>
-                                <p>Their new sales hire received a research-grade pipeline on day one. Instead of cold-starting from scratch, they had qualified prospects with context and a plan for reaching them. The owner stopped losing opportunities to disorganization.</p>
+                                <p>Their new sales hire received a research-grade pipeline on day one. Instead of cold-starting from scratch, they had qualified prospects with context and a plan for reaching them. Business development became a repeatable operation instead of a founder dependency.</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Case Study 2 -->
-                <div class="case-study reveal reveal-delay-1">
-                    <div class="case-study-header" onclick="this.parentElement.classList.toggle('active')">
-                        <div class="case-study-left">
-                            <div class="case-study-number">02</div>
-                            <div>
-                                <h3>Business Management Platform for a Pet Company</h3>
-                                <div class="client-type">Pet services, breeding &amp; subscription management</div>
-                            </div>
-                        </div>
-                        <div class="case-study-toggle">+</div>
-                    </div>
-                    <div class="case-study-content">
-                        <div class="case-study-body">
-                            <div class="case-study-col">
-                                <h4>The Problem</h4>
-                                <p>Breeding records in one tool, client subscriptions in another, day-to-day operations in a third, billing somewhere else. Four tools, none of them connected. The owner was spending more time managing tools than managing the business.</p>
-                            </div>
-                            <div class="case-study-col">
-                                <h4>What I Built</h4>
-                                <p>One app that handles all of it. Breeding management, client portal, subscription tracking, and operations dashboard. Built around how the business actually runs, not how a generic SaaS product thinks it should.</p>
-                            </div>
-                            <div class="case-study-col">
-                                <h4>The Result</h4>
-                                <p>The owner went from juggling four logins to one. Clients got a better experience. Nothing falls through the cracks anymore. The platform costs less per month than the four tools it replaced.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Case Study 3 -->
+                <!-- 03 -->
                 <div class="case-study reveal reveal-delay-2">
                     <div class="case-study-header" onclick="this.parentElement.classList.toggle('active')">
                         <div class="case-study-left">
                             <div class="case-study-number">03</div>
                             <div>
-                                <h3>Workforce Architecture for a Growing Industrial Operation</h3>
-                                <div class="client-type">40+ employees, manufacturing &amp; field services</div>
+                                <span class="case-study-tag">Demonstration build</span>
+                                <h3>Social Media App for a Pet-Services Business</h3>
+                                <div class="client-type">Pet services, consumer app</div>
+                            </div>
+                        </div>
+                        <div class="case-study-toggle">+</div>
+                    </div>
+                    <div class="case-study-content">
+                        <div class="case-study-body">
+                            <div class="case-study-col">
+                                <h4>The Build</h4>
+                                <p>A custom social app for a pet-services business, designed and built end to end rather than adapted from a template.</p>
+                            </div>
+                            <div class="case-study-col">
+                                <h4>What Shipped</h4>
+                                <p>Phase one, deployed and working.</p>
+                            </div>
+                            <div class="case-study-col">
+                                <h4>The Outcome</h4>
+                                <p>It was never adopted, and the work stopped there. It's on this page because the build was real, not because it became a business.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 04 -->
+                <div class="case-study reveal">
+                    <div class="case-study-header" onclick="this.parentElement.classList.toggle('active')">
+                        <div class="case-study-left">
+                            <div class="case-study-number">04</div>
+                            <div>
+                                <span class="case-study-tag">Demonstration build</span>
+                                <h3>Rough-Order Estimating Engine</h3>
+                                <div class="client-type">Underground utility distribution, ROM estimating</div>
                             </div>
                         </div>
                         <div class="case-study-toggle">+</div>
@@ -127,15 +162,15 @@
                         <div class="case-study-body">
                             <div class="case-study-col">
                                 <h4>The Problem</h4>
-                                <p>A senior specialist and a first-year hire had the same title. There were no career paths, no leveling structure, and no framework to explain compensation decisions. Retention was suffering and the owner couldn't articulate why people were leaving.</p>
+                                <p>Rough-order estimates for utility installs come out of judgment and a spreadsheet. Months later, when the number is questioned, nobody can reconstruct how it was reached or which assumptions moved it.</p>
                             </div>
                             <div class="case-study-col">
                                 <h4>What I Built</h4>
-                                <p>Complete role catalog covering 30+ role/level combinations. Title progressions, job descriptions written for the actual operation, compensation bands, and a career framework the team could see and understand.</p>
+                                <p>An estimating engine where the rules live in configuration files a client can read, and the engine itself is deterministic code: intake, takeoff, pricing, then a rough-order range. The AI is fenced to one job, reading documents to pre-fill the intake form, and it never prices anything. Every output carries a stamp recording exactly which rules produced the number.</p>
                             </div>
                             <div class="case-study-col">
                                 <h4>The Result</h4>
-                                <p>The company could now explain to every employee where they stood, what the next step looked like, and what it would take to get there. Compensation decisions became defensible. Retention conversations changed.</p>
+                                <p>Built and demonstrated live in July 2026. It's a demonstration of method rather than a client system, and its design is the diagram on the Ownership and Continuity page.</p>
                             </div>
                         </div>
                     </div>
@@ -165,6 +200,7 @@
                 <ul class="footer-links">
                     <li><a href="services.html">Services</a></li>
                     <li><a href="work.html">Work</a></li>
+                    <li><a href="ownership.html">Ownership</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>

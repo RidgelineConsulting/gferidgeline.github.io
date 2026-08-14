@@ -2,19 +2,30 @@
    CSS VARIABLES
    ============================================ */
 :root {
-    --bg-primary: #0B0B0F;
-    --bg-surface: #141419;
-    --bg-elevated: #1C1C24;
-    --accent: #859A6A;
-    --accent-hover: #97AC7C;
-    --accent-glow: rgba(133, 154, 106, 0.15);
-    --accent-border: rgba(133, 154, 106, 0.25);
-    --accent-border-hover: rgba(133, 154, 106, 0.3);
-    --text-primary: #F2EDE8;
-    --text-secondary: #A0A0A8;
-    --text-muted: #6E6E78;
-    --border: #2A2A33;
+    /* Ink / ridge / rust accents from the scoping app (Drawing Set); ground cooled to stone-sage */
+    --bg-primary: #EDEEE6;
+    --bg-surface: #E2E5D6;
+    --bg-elevated: #FAFAF5;
+    --ink: #1C1C24;
+    --ink-soft: #2A2A33;
+    --accent: #5C7046;
+    --accent-hover: #6B8052;
+    --accent-glow: rgba(92, 112, 70, 0.12);
+    --accent-border: rgba(92, 112, 70, 0.3);
+    --accent-border-hover: rgba(92, 112, 70, 0.4);
+    --orange: #A4552D;
+    --orange-deep: #8B4726;
+    --orange-glow: rgba(164, 85, 45, 0.1);
+    --orange-border: rgba(164, 85, 45, 0.35);
+    --orange-foreground: #FBFAF7;
+    --text-primary: #1C1C24;
+    --text-secondary: #4A4A52;
+    --text-muted: #6E6E76;
+    --border: #D3D7C6;
+    --text-on-ink: #F2EDE8;
+    --text-on-ink-soft: #A9A9B2;
     --font-display: 'Syne', sans-serif;
+    --font-heading: 'Oswald', sans-serif;
     --font-body: 'Outfit', sans-serif;
     --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     --max-width: 1200px;
@@ -62,7 +73,7 @@ a:hover { color: var(--accent-hover); }
     padding: 0 2rem;
 }
 
-.highlight { color: var(--accent); }
+.highlight { color: var(--orange); }
 
 /* ============================================
    ANIMATIONS
@@ -98,7 +109,7 @@ nav {
 }
 
 nav.scrolled {
-    background: rgba(11, 11, 15, 0.95);
+    background: rgba(237, 238, 230, 0.92);
     backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--border);
     padding: 0.75rem 0;
@@ -151,15 +162,15 @@ nav .container {
 }
 
 .nav-cta {
-    background: var(--accent) !important;
-    color: var(--bg-primary) !important;
+    background: var(--orange) !important;
+    color: var(--orange-foreground) !important;
     padding: 0.6rem 1.5rem !important;
     border-radius: 4px;
     font-weight: 600 !important;
     transition: background var(--transition) !important;
 }
 
-.nav-cta:hover { background: var(--accent-hover) !important; }
+.nav-cta:hover { background: var(--orange-deep) !important; color: var(--orange-foreground) !important; }
 
 .mobile-toggle {
     display: none;
@@ -194,7 +205,7 @@ nav .container {
     right: -20%;
     width: 800px;
     height: 800px;
-    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(92, 112, 70, 0.18) 0%, transparent 70%);
     pointer-events: none;
 }
 
@@ -204,7 +215,7 @@ nav .container {
     left: 0;
     right: 0;
     height: 200px;
-    opacity: 0.06;
+    opacity: 0.9;
 }
 
 .hero-content {
@@ -230,21 +241,22 @@ nav .container {
     content: '';
     display: block;
     width: 40px;
-    height: 1px;
-    background: var(--accent);
+    height: 3px;
+    background: var(--orange);
 }
 
 .hero h1 {
-    font-family: var(--font-display);
+    font-family: var(--font-heading);
     font-size: clamp(2.8rem, 6vw, 5rem);
-    font-weight: 800;
-    line-height: 1.05;
-    letter-spacing: -0.02em;
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
     margin-bottom: 1.5rem;
 }
 
 .hero h1 .highlight {
-    color: var(--accent);
+    color: var(--orange);
 }
 
 .hero-sub {
@@ -259,8 +271,8 @@ nav .container {
     display: inline-flex;
     align-items: center;
     gap: 0.75rem;
-    background: var(--accent);
-    color: var(--bg-primary);
+    background: var(--orange);
+    color: var(--orange-foreground);
     padding: 1rem 2rem;
     font-family: var(--font-display);
     font-weight: 700;
@@ -271,8 +283,8 @@ nav .container {
 }
 
 .hero-cta:hover {
-    background: var(--accent-hover);
-    color: var(--bg-primary);
+    background: var(--orange-deep);
+    color: var(--orange-foreground);
     transform: translateY(-2px);
 }
 
@@ -300,7 +312,7 @@ nav .container {
     right: -20%;
     width: 600px;
     height: 600px;
-    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(92, 112, 70, 0.18) 0%, transparent 70%);
     pointer-events: none;
 }
 
@@ -326,16 +338,17 @@ nav .container {
     content: '';
     display: block;
     width: 40px;
-    height: 1px;
-    background: var(--accent);
+    height: 3px;
+    background: var(--orange);
 }
 
 .page-header h1 {
-    font-family: var(--font-display);
+    font-family: var(--font-heading);
     font-size: clamp(2.4rem, 5vw, 3.8rem);
-    font-weight: 800;
+    font-weight: 600;
     line-height: 1.1;
-    letter-spacing: -0.02em;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
     margin-bottom: 1.5rem;
     max-width: 800px;
 }
@@ -371,16 +384,17 @@ section {
     content: '';
     display: block;
     width: 30px;
-    height: 1px;
-    background: var(--accent);
+    height: 3px;
+    background: var(--orange);
 }
 
 .section-title {
-    font-family: var(--font-display);
+    font-family: var(--font-heading);
     font-size: clamp(2rem, 4vw, 3rem);
-    font-weight: 800;
-    line-height: 1.1;
-    letter-spacing: -0.02em;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
     margin-bottom: 1.5rem;
 }
 
@@ -431,13 +445,13 @@ section {
     width: 36px;
     height: 36px;
     min-width: 36px;
-    background: var(--accent-glow);
-    border: 1px solid var(--accent-border);
+    background: var(--orange-glow);
+    border: 1px solid var(--orange-border);
     border-radius: 4px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--accent);
+    color: var(--orange-deep);
     font-family: var(--font-display);
     font-weight: 800;
     font-size: 0.8rem;
@@ -455,17 +469,20 @@ section {
 
 .problem-answer {
     padding: 2.5rem;
-    background: var(--bg-surface);
+    background: var(--bg-elevated);
     border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
     border-radius: 8px;
     position: sticky;
     top: 6rem;
 }
 
 .problem-answer h3 {
-    font-family: var(--font-display);
+    font-family: var(--font-heading);
     font-size: 1.5rem;
-    font-weight: 700;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
     margin-bottom: 1rem;
 }
 
@@ -497,7 +514,7 @@ section {
 
 .service-card {
     padding: 2.5rem;
-    background: var(--bg-primary);
+    background: var(--bg-elevated);
     border: 1px solid var(--border);
     border-radius: 8px;
     transition: all var(--transition);
@@ -512,7 +529,7 @@ section {
     left: 0;
     right: 0;
     height: 3px;
-    background: var(--accent);
+    background: var(--orange);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
@@ -534,8 +551,9 @@ section {
     font-weight: 700;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: var(--accent);
-    border: 1px solid var(--accent-border-hover);
+    color: #FBFAF7;
+    background: var(--accent);
+    border: 1px solid var(--accent);
     padding: 0.3rem 0.75rem;
     border-radius: 3px;
     margin-bottom: 1.25rem;
@@ -606,8 +624,8 @@ section {
 }
 
 .supporting-item:hover {
-    border-color: rgba(133, 154, 106, 0.2);
-    background: var(--bg-primary);
+    border-color: var(--accent-border);
+    background: var(--bg-elevated);
 }
 
 .supporting-item h4 {
@@ -631,7 +649,7 @@ section {
     border-top: 1px solid var(--border);
 }
 
-.service-detail:nth-child(even) {
+.service-detail:nth-of-type(odd) {
     background: var(--bg-surface);
 }
 
@@ -643,10 +661,12 @@ section {
 }
 
 .service-detail-content h2 {
-    font-family: var(--font-display);
+    font-family: var(--font-heading);
     font-size: clamp(1.8rem, 3vw, 2.4rem);
-    font-weight: 800;
-    line-height: 1.15;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
     margin-bottom: 1.5rem;
 }
 
@@ -687,16 +707,13 @@ section {
 
 .service-detail-sidebar {
     padding: 2.5rem;
-    background: var(--bg-surface);
+    background: var(--bg-elevated);
     border: 1px solid var(--border);
     border-radius: 8px;
     position: sticky;
     top: 6rem;
 }
 
-.service-detail:nth-child(even) .service-detail-sidebar {
-    background: var(--bg-primary);
-}
 
 .service-detail-sidebar h3 {
     font-family: var(--font-display);
@@ -740,7 +757,7 @@ section {
 }
 
 .case-study {
-    background: var(--bg-surface);
+    background: var(--bg-elevated);
     border: 1px solid var(--border);
     border-radius: 8px;
     overflow: hidden;
@@ -748,7 +765,7 @@ section {
 }
 
 .case-study:hover {
-    border-color: rgba(133, 154, 106, 0.2);
+    border-color: var(--accent-border);
 }
 
 .case-study-header {
@@ -761,7 +778,7 @@ section {
 }
 
 .case-study-header:hover {
-    background: var(--bg-elevated);
+    background: var(--bg-surface);
 }
 
 .case-study-left {
@@ -771,9 +788,9 @@ section {
 }
 
 .case-study-number {
-    font-family: var(--font-display);
+    font-family: var(--font-heading);
     font-size: 2rem;
-    font-weight: 800;
+    font-weight: 600;
     color: var(--accent);
     opacity: 0.5;
     min-width: 50px;
@@ -783,6 +800,31 @@ section {
     font-family: var(--font-display);
     font-weight: 700;
     font-size: 1.15rem;
+}
+
+.case-study-tag {
+    display: inline-block;
+    font-family: var(--font-display);
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+    padding: 0.2rem 0.55rem;
+    border-radius: 3px;
+    margin-bottom: 0.5rem;
+}
+
+.case-study-tag.tag-client {
+    color: #FBFAF7;
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.case-study-tag.tag-own {
+    color: var(--orange-deep);
+    border-color: var(--orange-border);
 }
 
 .case-study-header .client-type {
@@ -809,7 +851,7 @@ section {
 }
 
 .case-study.active .case-study-content {
-    max-height: 600px;
+    max-height: 1400px;
 }
 
 .case-study-body {
@@ -866,19 +908,20 @@ section {
 
 .stat-card {
     padding: 1.5rem;
-    background: var(--bg-primary);
+    background: var(--bg-elevated);
     border: 1px solid var(--border);
+    border-top: 3px solid var(--accent);
     border-radius: 6px;
 }
 
 .about-surface .stat-card {
-    background: var(--bg-primary);
+    background: var(--bg-elevated);
 }
 
 .stat-number {
-    font-family: var(--font-display);
+    font-family: var(--font-heading);
     font-size: 2.25rem;
-    font-weight: 800;
+    font-weight: 600;
     color: var(--accent);
     line-height: 1;
     margin-bottom: 0.5rem;
@@ -907,7 +950,7 @@ section {
     width: 8px;
     height: 8px;
     min-width: 8px;
-    background: var(--accent);
+    background: var(--orange);
     border-radius: 2px;
     margin-top: 0.5rem;
 }
@@ -961,9 +1004,9 @@ section {
     font-family: var(--font-display);
     font-weight: 800;
     font-size: 1.1rem;
-    color: var(--accent);
+    color: #FBFAF7;
     margin: 0 auto 1.5rem;
-    background: var(--bg-primary);
+    background: var(--accent);
     position: relative;
     z-index: 2;
 }
@@ -997,9 +1040,11 @@ section {
 }
 
 .contact-info h3 {
-    font-family: var(--font-display);
+    font-family: var(--font-heading);
     font-size: 1.5rem;
-    font-weight: 700;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
     margin-bottom: 1rem;
 }
 
@@ -1022,6 +1067,11 @@ section {
     gap: 0.75rem;
     color: var(--text-secondary);
     font-size: 0.95rem;
+    transition: color var(--transition);
+}
+
+a.contact-line:hover {
+    color: var(--orange-deep);
 }
 
 .contact-line svg {
@@ -1059,7 +1109,7 @@ section {
 .form-group input,
 .form-group textarea,
 .form-group select {
-    background: var(--bg-primary);
+    background: var(--bg-elevated);
     border: 1px solid var(--border);
     border-radius: 4px;
     padding: 0.85rem 1rem;
@@ -1090,8 +1140,8 @@ section {
 }
 
 .form-submit {
-    background: var(--accent);
-    color: var(--bg-primary);
+    background: var(--orange);
+    color: var(--orange-foreground);
     border: none;
     padding: 1rem 2rem;
     font-family: var(--font-display);
@@ -1105,7 +1155,8 @@ section {
 }
 
 .form-submit:hover {
-    background: var(--accent-hover);
+    background: var(--orange-deep);
+    color: var(--orange-foreground);
     transform: translateY(-2px);
 }
 
@@ -1121,18 +1172,22 @@ section {
 .cta-banner {
     padding: 5rem 0;
     text-align: center;
-    border-top: 1px solid var(--border);
+    background: var(--ink);
+    border-top: 3px solid var(--orange);
 }
 
 .cta-banner h2 {
-    font-family: var(--font-display);
+    font-family: var(--font-heading);
     font-size: clamp(1.8rem, 3.5vw, 2.5rem);
-    font-weight: 800;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
     margin-bottom: 1rem;
+    color: var(--text-on-ink);
 }
 
 .cta-banner p {
-    color: var(--text-secondary);
+    color: var(--text-on-ink-soft);
     font-size: 1.05rem;
     max-width: 550px;
     margin: 0 auto 2rem;
@@ -1148,7 +1203,8 @@ section {
    ============================================ */
 footer {
     padding: 3rem 0;
-    border-top: 1px solid var(--border);
+    background: var(--ink);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .footer-inner {
@@ -1162,11 +1218,11 @@ footer {
     font-weight: 800;
     font-size: 0.85rem;
     letter-spacing: 0.08em;
-    color: var(--text-muted);
+    color: var(--text-on-ink-soft);
 }
 
 .footer-logo-text .gfe {
-    color: rgba(133, 154, 106, 0.4);
+    color: rgba(92, 112, 70, 0.8);
 }
 
 .footer-links {
@@ -1176,7 +1232,7 @@ footer {
 }
 
 .footer-links a {
-    color: var(--text-muted);
+    color: var(--text-on-ink-soft);
     font-size: 0.8rem;
     font-weight: 500;
     letter-spacing: 0.03em;
@@ -1184,16 +1240,60 @@ footer {
 }
 
 .footer-links a:hover {
-    color: var(--text-secondary);
+    color: var(--text-on-ink);
 }
 
 footer .footer-copy {
     text-align: center;
-    color: var(--text-muted);
+    color: var(--text-on-ink-soft);
     font-size: 0.75rem;
     margin-top: 1.5rem;
     padding-top: 1.5rem;
-    border-top: 1px solid var(--border);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ============================================
+   ARCHITECTURE FIGURE (De-Risking page)
+   ============================================ */
+.arch-figure {
+    margin-top: 4rem;
+    padding: 2.5rem;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.arch-figure-head {
+    max-width: 760px;
+    margin-bottom: 2rem;
+}
+
+.arch-figure-head h3 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+}
+
+.arch-figure-head p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.arch-figure svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.arch-figure-caption {
+    margin-top: 1.25rem;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.6;
 }
 
 /* ============================================
@@ -1229,6 +1329,12 @@ footer .footer-copy {
 @media (max-width: 768px) {
     section { padding: 4rem 0; }
 
+    /* The horizontal logo at 45px tall overruns a phone viewport and shoves the
+       menu toggle off-screen. Constrain by width so the toggle stays reachable. */
+    .container { padding: 0 1.25rem; }
+    .nav-logo img { height: auto; width: 190px; max-width: 52vw; }
+    .mobile-toggle { flex: 0 0 auto; }
+
     .nav-links { display: none; }
     .nav-links.active {
         display: flex;
@@ -1237,7 +1343,7 @@ footer .footer-copy {
         top: 100%;
         left: 0;
         right: 0;
-        background: rgba(11, 11, 15, 0.98);
+        background: rgba(237, 238, 230, 0.98);
         backdrop-filter: blur(20px);
         padding: 1.5rem 2rem;
         border-bottom: 1px solid var(--border);

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -7,13 +7,13 @@
     <meta name="description" content="Start a conversation with Ridgeline Consulting. No pitch, no pressure. Tell me what's going on and I'll tell you if I can help.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="styles.css">
     <meta property="og:title" content="Ridgeline Consulting">
     <meta property="og:description" content="Find the real problem. Build the fix.">
     <meta property="og:image" content="https://gferidgeline.com/og-image.png">
-    <meta property="og:url" content="https://gferidgeline.com">
+    <meta property="og:url" content="https://gferidgeline.com/contact.html">
 </head>
 <body>
 
@@ -26,6 +26,7 @@
             <ul class="nav-links" id="navLinks">
                 <li><a href="services.html">Services</a></li>
                 <li><a href="work.html">Work</a></li>
+                <li><a href="ownership.html">Ownership</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="contact.html" class="nav-cta active">Let's Talk</a></li>
             </ul>
@@ -55,14 +56,14 @@
                     <p>Fill out the form or reach out directly. I'll get back to you within one business day. If there's a fit, I'll schedule a call to dig into what's going on. No cost, no obligation. Just a real conversation about whether I can solve the problem you're sitting on.</p>
 
                     <div class="contact-details">
-                        <div class="contact-line">
+                        <a class="contact-line" href="tel:+17575895002">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                             (757) 589-5002
-                        </div>
-                        <div class="contact-line">
+                        </a>
+                        <a class="contact-line" href="mailto:andrew@gferidgeline.com">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                             andrew@gferidgeline.com
-                        </div>
+                        </a>
                         <div class="contact-line">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
                             Wabash, Indiana
@@ -71,6 +72,7 @@
                 </div>
 
                 <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+                    <input type="text" name="website_url" id="website_url" style="display:none" tabindex="-1" autocomplete="off">
                     <div class="form-row">
                         <div class="form-group">
                             <label for="name">Name</label>
@@ -97,18 +99,19 @@
                         <select id="interest" name="interest">
                             <option value="">Select one</option>
                             <option value="diagnostic">Not sure yet / need a diagnostic</option>
-                            <option value="consolidation">Too many tools / need to consolidate</option>
-                            <option value="workforce">Workforce &amp; retention issues</option>
-                            <option value="process">Process documentation &amp; systems</option>
-                            <option value="leadgen">Lead generation &amp; pipeline</option>
-                            <option value="estimation">Estimation &amp; project systems</option>
+                            <option value="operations">An operations system (CRM, tracking, portal)</option>
+                            <option value="estimation">Estimating capacity &amp; bid systems</option>
+                            <option value="workforce">Workforce architecture &amp; retention</option>
+                            <option value="process">Process documentation &amp; audit readiness</option>
+                            <option value="leadgen">Pipeline intelligence</option>
+                            <option value="diligence">Vendor diligence questions</option>
                             <option value="other">Something else</option>
                         </select>
                     </div>
 
                     <div class="form-group">
                         <label for="message">Tell me what's going on</label>
-                        <textarea id="message" name="message" rows="5" placeholder="What tools are you running? Where does it hurt? What does 'fixed' look like for you?"></textarea>
+                        <textarea id="message" name="message" rows="5" placeholder="How does your operation run today? Where does it hurt? What does 'fixed' look like for you?"></textarea>
                     </div>
 
                     <button type="submit" class="form-submit">Send Message</button>
@@ -126,6 +129,7 @@
                 <ul class="footer-links">
                     <li><a href="services.html">Services</a></li>
                     <li><a href="work.html">Work</a></li>
+                    <li><a href="ownership.html">Ownership</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
@@ -149,19 +153,25 @@
         function handleSubmit(e) {
             e.preventDefault();
 
+            // Honeypot: real visitors never see or fill this field.
+            if (document.getElementById('website_url').value) return;
+
             var interestSelect = document.getElementById('interest');
-            var interestText = interestSelect.options[interestSelect.selectedIndex].text;
-            var message = document.getElementById('message').value;
-            var needs = interestSelect.value
-                ? interestText + '\n' + message
-                : message;
+            var interestText = interestSelect.value
+                ? interestSelect.options[interestSelect.selectedIndex].text
+                : 'Not specified';
+            var name = document.getElementById('name').value;
 
             var payload = {
-                name: document.getElementById('name').value,
+                access_key: '47ddf974-978d-43c6-bb72-f4e200d62951',
+                subject: 'Website inquiry from ' + name,
+                from_name: 'gferidgeline.com contact form',
+                name: name,
                 email: document.getElementById('email').value,
                 company_name: document.getElementById('company_name').value,
                 company_website: document.getElementById('company').value,
-                needs: needs
+                dealing_with: interestText,
+                message: document.getElementById('message').value
             };
 
             var btn = document.querySelector('.form-submit');
@@ -169,9 +179,9 @@
             btn.disabled = true;
             btn.textContent = 'Sending...';
 
-            fetch('https://gferidgeline.app.n8n.cloud/webhook/prospect-inquiry', {
+            fetch('https://api.web3forms.com/submit', {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
                 body: JSON.stringify(payload)
             })
             .then(function(res) {
