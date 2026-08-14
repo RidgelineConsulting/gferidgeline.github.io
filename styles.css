@@ -209,11 +209,14 @@ nav .container {
     pointer-events: none;
 }
 
+/* SVG is a replaced element: without an explicit width it sizes from its
+   intrinsic 1440x200 ratio and stops dead on wider displays. */
 .hero-ridgeline {
     position: absolute;
     bottom: 0;
     left: 0;
     right: 0;
+    width: 100%;
     height: 200px;
     opacity: 0.9;
 }
